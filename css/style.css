@@ -1,0 +1,688 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    min-width: 1200px;
+    margin: 0 auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(9, 9, 96);
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    
+}
+.first{
+    width: 50px;
+    height: 50px;
+    padding: 15px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 55px;
+    padding-left: 205px;
+}
+nav ul li{
+    color: white;
+    font-size: larger;
+    margin-top: 10px;
+}
+nav ul li:hover{
+    color: cornflowerblue;
+}
+nav ul a{
+    text-decoration: none;
+}
+.loginbtn{
+    
+    width: 80px;
+    height: 40px;
+    margin: 15px 15px;
+    align-items: center;
+    text-align: center;
+    font-size: larger;
+    background-color: rgb(232, 158, 21);
+    color: white;
+    border-radius: 15px;
+    border: none;
+    font-weight: 700;
+}
+header{
+    background-color: rgb(9, 9, 96);
+    color: white;
+}
+.read{
+    width: 600px;
+    line-height: 1.5;
+    margin-top: 15px;
+}
+.bookchat{
+    display: flex;
+    justify-content: space-around;
+    gap: 55px;
+}
+.try{
+    background-color: orange;
+    border: none;
+    color: white;
+    height: 55px;
+    width: 200px;
+    font-size: large;
+    font-weight: 550;
+    border-radius: 15px;
+}
+.try:hover{
+    background-color: #ec8926;
+}
+.btn{
+    display: flex;
+    gap: 15px;
+}
+.storytime{
+    display: flex;
+    background-color: whitesmoke;
+    justify-content: space-around;
+    border: 1px solid gray;
+    
+}
+.quality{
+    width: 550px;
+    line-height: 1.5;
+}
+.letter img{
+    width: 452px;
+    height: 300px;
+}
+.quality button{
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-weight: 600;
+    border-radius: 15px;
+}
+.quality button:hover{
+    background-color: #ec8926;
+}
+.family{
+    display: flex;
+    justify-content: space-around;
+}
+.plan{
+    width: 550px;
+    line-height: 1.5;
+}
+.plan button:hover{
+    background-color: #ec8926;
+}
+.plan h1{
+    color: rgb(11, 11, 145);
+}
+.plan button{
+    border: none;
+    background-color: rgb(229, 153, 13);
+    color: white;
+    font-weight: 600;
+    padding: 15px;
+    border-radius: 15px;
+}
+.gift img{
+    width: 500px;
+}
+.work{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(176, 227, 248);
+    padding: 55px;
+}
+.internet{
+    width: 550px;
+    line-height: 2;
+}
+.internet button:hover{
+    background-color: #ec8926;
+}
+.video img{
+    width: 450px;
+}
+.internet h1{
+     color: rgb(11, 11, 145);
+}
+.internet button{
+    width: 150px;
+    background-color: orange;
+    color: white;
+    font-weight: 600;
+    border: none;
+    padding: 15px;
+    border-radius: 15px;
+}
+.bridge{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 55px;
+}
+.power{
+    width: 550px;
+    line-height: 1.5;
+    
+}
+.power h1{
+     color: rgb(11, 11, 145);
+}
+.bridge button{
+    border: none;
+    background-color: orange;
+    color: white;
+    font-weight: 600;
+    padding: 15px;
+    border-radius: 15px;
+}
+.library img{
+    width: 400px;
+}
+.dots{
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: white;
+}
+.nadine{
+    background: linear-gradient(to right,rgb(227, 89, 95) 50%,brown 50%);
+    padding: 25px;
+}
+.dot1{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgb(78, 8, 8);
+}
+.sixdots{
+    display: flex;
+    gap: 7px;
+    padding-left: 125px;
+}
+.woke{
+     background-color: rgb(227, 89, 89);
+     width: 940px;
+    padding-left: 155px;
+}
+.nadine{
+    display: flex;
+    justify-content: center;
+   margin-top: 15px;
+}
+.morning{
+    width: 350px;
+    background-color: brown;
+    border: 2px solid brown;
+    color: white;
+    padding: 25px;
+}
+cite{
+    color: white;
+    padding-left: 252px;
+}
+.readeo{
+    background-color: brown;
+    color: white;
+    padding: 25px;
+    width: 950px;
+    padding-left: 125px;
+}
+.readeo p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+footer{
+    background-color: rgb(9, 9, 96); 
+    color: white;  
+}
+.foot{
+    background-color: rgb(9, 9, 96);   
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+.foot ul{
+    list-style: none;
+}
+.copyrights{
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+}
+.icons{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 8px;
+}
+.icons img{
+    width: 50px;
+}
+.freevolunteers{
+    display: flex;
+    justify-content: center;
+    margin-top: 125px;
+}
+.guestreader{
+    width: 500px;
+}
+.guestreader button{
+    border: none;
+    background-color: orange;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: 600;
+}
+.guestreader button:hover{
+    background-color: #ec8926;
+}
+ .card{
+    background-color: white;
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    color: black;
+    line-height: 2;
+   
+} 
+ /* .card::before{
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 100px;
+     border-radius: 50%;
+      z-index: 0;
+}  */
+
+  .avatar img{
+      position: absolute;
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px;
+      height: 120px;
+      background-color: orange;
+      border-radius: 50%;
+      border: 16px solid #0a1d4d;
+      object-fit: cover;
+  transition: transform 0.2s;
+     
+ } 
+
+.words button:hover{
+    background-color: #ec8926;
+}
+.load:hover{
+    background-color: #ec8926;
+}
+
+
+ .guards{
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    padding: 25px;
+ }
+ .card button{
+    border: none;
+    background-color: orange;
+    color: white;
+    font-weight: 600;
+    width: 150px;
+    padding: 15px;
+    border-radius: 15px;
+ }
+ .freeaccount{
+    width: 350px;
+    text-align: center;
+ }
+ .freeaccount img{
+    width: 350px;
+ }
+ .freeaccount button{
+    border: none;
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    font-size: larger;
+    font-weight: 600;
+    
+}
+ .steps{
+    display: flex;
+    justify-content: space-around;
+    
+ }
+ .simons{
+    text-align: center;
+    line-height: 2;
+    padding: 25px;
+ }
+ .simons button{
+    border: none;
+    background-color: orange;
+    color: white;
+    font-weight: 600;
+    padding: 15px;
+    border-radius: 15px;
+    width: 250px;
+    font-size: large
+ }
+ .simons button:hover{
+    background-color: #ec8926;
+    cursor: pointer;
+ }
+ .kevinbooks img{
+    width: 200px;
+    height: 200px;
+ }
+ .kevinbooks{
+    display: grid;
+    grid-template-columns: repeat(5,150px);
+    row-gap: 25px;
+    gap: 75px;
+    
+    margin-top: 55px;
+    justify-content: center;
+ }
+.bowl{
+    background-color: rgb(136, 170, 234);
+    padding: 25px;
+}
+.bowl button{
+    border: none;
+    background-color: orange;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: 600;
+    width: 150px;
+}
+.enjoying{
+    text-align: center;
+}
+.gold{
+    background-color: rgb(173, 216, 238);
+    display: flex;
+    gap: 55px;
+    justify-content: center;
+    padding: 45px;
+}
+.chats{
+    line-height: 3.5;
+    margin-top: 75px;
+}
+.gold div{
+    width: 300px;
+}
+.gold img{
+    width: 15px;
+    height: 15px;
+}
+.tick{
+    background-color: white;
+    text-align: center;
+    height: 60vh;
+    border-radius: 15px;
+    
+}
+.tick img{
+    width: 30px;
+    height: 30px;
+}
+.goldplan img{
+    width: 30px;
+    height: 30px;
+}
+.goldplan{
+    background-color: white;
+    text-align: center;
+     height: 60vh;
+      border-radius: 15px;
+}
+.goldplan button:hover{
+    background-color: #ec8926;;
+}
+.freebtn:hover{
+    background-color: #ec8926;;
+}
+
+.formbtn::after{
+    content: "Get started for free";
+    position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+.formbtn:hover::after{
+    opacity: 1;
+}
+.formbtn span {
+  display: inline-block;
+  transition: opacity 0.1s;
+}
+.formbtn:hover span{
+    opacity: 0;
+}
+.tick button{
+    border: 2px solid rgb(42, 148, 210);
+    padding: 15px;
+    color: blue;
+    font-weight: 600;
+    width: 150px;
+    border-radius: 15px;
+}
+.goldplan button{
+    border: none;
+    background-color: orange;
+    color: white;
+    font-weight: 600;
+    padding: 15px;
+    width: 150px;
+    border-radius: 15px;
+}
+.bookperks{
+    display: flex;
+      background-color: rgb(9, 9, 96); 
+      color: white;
+      justify-content: center;
+      padding: 15px;
+      gap: 75px;
+}.spots{
+    width: 350px;
+    text-align: center;
+}
+.customize{
+    background-color: rgb(9, 9, 96); 
+    color: white;
+    padding: 25px;
+}
+.freebtn{
+    width: 250PX;
+    border: none;
+    background-color: orange;
+    color: white;
+    font-weight: 600;    
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+.customize h1{
+    text-align: center;
+    padding: 15px;
+}
+.frequent{
+    background-color: rgb(179, 229, 240);
+    text-align: left;
+    padding-left: 255px;
+}
+.sign{
+     background-color: rgb(179, 229, 240);
+     text-align: center;
+     justify-content: center;
+     padding: 25px;
+}
+.frequent img{
+    width: 30px;
+    height: 30px;
+    padding: 7px;
+    
+}
+.frequent div{
+    background-color: white;
+    width: 80%;
+    margin-bottom: 10px;
+    align-items: center;
+    line-height: 2.5;
+}
+.frequent strong{
+    text-align: center;
+}
+.coby{
+    display: flex;
+    justify-content: center;
+    padding: 45px;
+    gap: 25px;
+}
+.firstcoby{
+    width: 550px;
+}
+.coby img{
+    width: 450px;
+}
+.screens{
+    font-size: larger;
+    font-weight: 600;
+    color: #0a1d4d;
+}
+.gallery{
+    background-color: rgb(153, 223, 240);
+}
+.trial{
+    text-align: center;
+    color: #123bcd;
+    font-size: xx-large;
+    font-weight: 550;
+}
+.second{
+    line-height: 0.1;
+    color: gray;
+    padding: 35px;
+}
+.third{
+    background-color: rgb(163, 219, 243);
+    padding: 75px;
+    text-align: center;
+    line-height: 1.5;
+}
+.google{
+    background-color: white;
+    border-radius: 25px;
+    color: black;
+    width: 400px;
+    border: none;
+    padding: 11px;
+}
+.google img{
+    width: 30px;
+    height: 30px;
+}
+.apple{
+    background-color: black;
+    border-radius: 25px;
+    color: white;
+    width: 400px;
+    border: none;
+    padding: 11px;
+    margin-bottom: 15px;
+}
+.forms input{
+    border: none;
+    padding: 15px;
+    width: 500px;
+    border-radius: 15px;
+    color: whitesmoke;
+    font-weight: 600;
+}
+.formbtn{
+    border: none;
+    background-color: orange;
+    color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: large;
+    position: relative;
+}
+ .dropdown {
+    position: relative;
+    display: inline-block;
+    left: 1050px;
+  }
+
+  .dropdown-button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #ec8926;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    
+  }
+
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 150px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    z-index: 1001;
+  }
+
+  .dropdown-content div {
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+
+  .dropdown-content div:hover {
+    background-color: #f0f0f0;
+  }
+
+  /* Overlay background */
+  .overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.3);
+    z-index: 1000;
+  }
+.fontthree{
+    font-size: xx-large;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+.fonttwo{
+    font-size: xx-large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.fontone{
+    font-size: xx-large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

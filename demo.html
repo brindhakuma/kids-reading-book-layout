@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Card Hover Image</title>
+<style>
+.card {
+  position: relative;
+  width: 250px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  text-align: center;
+  overflow: hidden; /* So the image stays within the card */
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+  position: relative; /* Needed for z-index */
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s; /* Optional for smoothness */
+}
+
+.avatar:hover img {
+  transform: scale(1.2); /* Bring it forward by enlarging */
+  z-index: 10; /* Brings it above other elements */
+  position: relative; /* Ensure z-index works */
+}
+
+.words h2 {
+  margin: 10px 0 5px 0;
+}
+
+.words p {
+  margin: 5px 0 15px 0;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="avatar">
+    <img src="images/Screenshot_2025-10-13_185559-removebg-preview.png">
+  </div><br><br>
+  <div class="words">
+    <h2>I'm a parent/guardian</h2>
+    <p>Wanting to share this program with my child's class</p>
+    <button>SHARE DETAILS</button>
+  </div>
+</div>
+
+</body>
+</html>
